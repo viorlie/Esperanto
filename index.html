@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Esperanto Fácil</title>
+
+<style>
+
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f1fff0;
+}
+
+header {
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:0 0 25px 25px;
+}
+
+.mascote {
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    background:white;
+}
+
+.container {
+    padding:20px;
+}
+
+.card {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:20px;
+    box-shadow:0 3px 8px #ccc;
+}
+
+input {
+    width:90%;
+    padding:12px;
+    border-radius:20px;
+    border:1px solid #aaa;
+}
+
+button {
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:20px;
+    margin-top:10px;
+}
+
+.menu {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.menu div {
+    background:#ffffff;
+    padding:20px;
+    text-align:center;
+    border-radius:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<header>
+
+<!-- Troque "mascote.png" pela imagem da mascote -->
+
+<img class="mascote" src="mascote.png">
+
+<h1>Esperanto Fácil 🌱</h1>
+
+<p>Lernu Esperanton kun amiko!</p>
+
+</header>
+
+
+<div class="container">
+
+
+<div class="card">
+
+<h2>🔎 Dicionário</h2>
+
+<input id="busca" placeholder="Digite uma palavra...">
+
+<button onclick="buscar()">Pesquisar</button>
+
+<p id="resultado"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>⭐ Palavra do dia</h2>
+
+<h3>Saluton</h3>
+
+<p>Olá / Oi</p>
+
+</div>
+
+
+
+<div class="menu">
+
+<div>
+📚
+<br>
+Lições
+</div>
+
+
+<div>
+⭐
+<br>
+Favoritos
+</div>
+
+
+<div>
+🎯
+<br>
+Quiz
+</div>
+
+
+<div>
+📈
+<br>
+Meu progresso
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>💬 Frase exemplo</h2>
+
+<p>
+Mi amas Esperanton.
+</p>
+
+<p>
+Eu amo Esperanto.
+</p>
+
+</div>
+
+
+
+
+</div>
+
+
+<script>
+
+function buscar(){
+
+let palavra =
+document.getElementById("busca").value;
+
+
+let dicionario = {
+
+"saluton":"Olá",
+
+"hej":"Oi",
+
+"bone":"Bom",
+
+"amo":"Amor",
+
+"kato":"Gato",
+
+"hundo":"Cachorro",
+
+"birdo":"Pássaro"
+
+};
+
+
+if(dicionario[palavra]){
+
+document.getElementById("resultado").innerHTML =
+palavra + " = " + dicionario[palavra];
+
+}
+
+else{
+
+document.getElementById("resultado").innerHTML =
+"Palavra não encontrada ainda.";
+
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
